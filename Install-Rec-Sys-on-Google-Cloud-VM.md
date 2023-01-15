@@ -164,7 +164,6 @@ $ vim service.conf
 
 ```python
 export CONDA_PATH="$HOME/miniconda3"
-export PORT="80"
 ```
 
 **Step 22**: Install screen.
