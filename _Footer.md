@@ -12,4 +12,4 @@
 * [SurpriseSimilarityMatrixJob](https://github.com/magistery-tps/rec-sys/wiki/SurpriseSimilarityMatrixJob)
 
 
-* [BertItemDistanceMatrixJob]()
+* [BertItemDistanceMatrixJob](https://github.com/magistery-tps/rec-sys/wiki/BertItemDistanceMatrixJob)
