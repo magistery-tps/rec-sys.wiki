@@ -1,0 +1,12 @@
+## Indice
+
+
+* [Instalar y iniciar Rec-sys](https://github.com/magistery-tps/rec-sys/wiki/Instalar-y-iniciar-aplicaci%C3%B3n)
+
+* [Correr Rec-Sys como un servicio systemd](https://github.com/magistery-tps/rec-sys/wiki/Rec-Sys-as--systemd-service)
+
+* [Instalar y iniciar Rec-sys en Google Cloud](https://github.com/magistery-tps/rec-sys/wiki/Install-Rec-Sys-on-Google-Cloud-VM)
+
+* [Calcular Matrices de Similitud user-user, item-item](https://github.com/magistery-tps/rec-sys/wiki/Calcular-Matrices-de-Similitud)
+
+* [SurpriseSimilarityMatrixJob](https://github.com/magistery-tps/rec-sys/wiki/SurpriseSimilarityMatrixJob)
