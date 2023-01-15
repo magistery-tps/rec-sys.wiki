@@ -10,3 +10,6 @@
 * [Calcular Matrices de Similitud user-user, item-item](https://github.com/magistery-tps/rec-sys/wiki/Calcular-Matrices-de-Similitud)
 
 * [SurpriseSimilarityMatrixJob](https://github.com/magistery-tps/rec-sys/wiki/SurpriseSimilarityMatrixJob)
+
+
+* [BertItemDistanceMatrixJob]()
