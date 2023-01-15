@@ -188,7 +188,7 @@ $ ip link
     link/ether 42:01:0a:96:00:03 brd ff:ff:ff:ff:ff:ff
 ```
 
-**Step 25**: Setup por forwarnind form 80 to 8000.
+**Step 25**: Setup port forwarding from 80 to 8000.
 
 ```bash
 $ sudo rec-sys/bin/setup-port-forwarding ens4
