@@ -1,6 +1,8 @@
 ## Indice
 
 
+### Instalación y deploy 
+
 * [Instalar y iniciar Rec-sys](https://github.com/magistery-tps/rec-sys/wiki/Instalar-y-iniciar-aplicaci%C3%B3n)
 
 * [Correr Rec-Sys como un servicio systemd](https://github.com/magistery-tps/rec-sys/wiki/Rec-Sys-as--systemd-service)
@@ -9,7 +11,8 @@
 
 * [Calcular Matrices de Similitud user-user, item-item](https://github.com/magistery-tps/rec-sys/wiki/Calcular-Matrices-de-Similitud)
 
-* [SurpriseSimilarityMatrixJob](https://github.com/magistery-tps/rec-sys/wiki/SurpriseSimilarityMatrixJob)
+### Implementación
 
+* [SurpriseSimilarityMatrixJob](https://github.com/magistery-tps/rec-sys/wiki/SurpriseSimilarityMatrixJob)
 
 * [BertItemDistanceMatrixJob](https://github.com/magistery-tps/rec-sys/wiki/BertItemDistanceMatrixJob)
