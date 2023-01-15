@@ -13,6 +13,8 @@
 
 ### Implementación
 
+* [Diagramas de despliegue](https://github.com/magistery-tps/rec-sys/wiki/Diagramas-de-despliegue)
+
 * [SurpriseSimilarityMatrixJob](https://github.com/magistery-tps/rec-sys/wiki/SurpriseSimilarityMatrixJob)
 
 * [BertItemDistanceMatrixJob](https://github.com/magistery-tps/rec-sys/wiki/BertItemDistanceMatrixJob)
