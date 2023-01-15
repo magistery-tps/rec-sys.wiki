@@ -1,6 +1,5 @@
 ## Indice
 
-
 ### Instalación y deploy 
 
 * [Instalar y iniciar Rec-sys](https://github.com/magistery-tps/rec-sys/wiki/Instalar-y-iniciar-aplicaci%C3%B3n)
@@ -18,3 +17,7 @@
 * [SurpriseSimilarityMatrixJob](https://github.com/magistery-tps/rec-sys/wiki/SurpriseSimilarityMatrixJob)
 
 * [BertItemDistanceMatrixJob](https://github.com/magistery-tps/rec-sys/wiki/BertItemDistanceMatrixJob)
+
+### Notebooks
+
+* [Notebooks y datasets](https://github.com/magistery-tps/rec-sys/wiki/Notebooks-y-datos)
