@@ -1,9 +1,13 @@
 ## Steps
 
 **Step 1**: Create a standard 2 cores and 8GB ram VM.
+
 **Step 2**: SSD Disck 10GB.
+
 **Step 3**: Ubuntu 18 LTS.
+
 **Step 4**: Access vya SSH shell.
+
 **Step 5**: Enable swap memory.
 
     ```bash
