@@ -207,4 +207,4 @@ $ systemctl --user restart recsys
 **Step 28**: Close ssh session.
 
 
-**Step 29**:  Go to [recsys.systes.net](http://recsys.systes.net)
+**Step 29**:  Go to [recsys.systes.net](http://recsys.sytes.net)
