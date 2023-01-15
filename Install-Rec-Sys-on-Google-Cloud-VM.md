@@ -115,26 +115,26 @@ MariaDB [recsys]> show tables;
 MariaDB [recsys]> exit;
 ```
 
-**Step 16**: Copiar file.service a `~/.config/systemd/user/`:
+**Step 16**: Copy file.service to `~/.config/systemd/user/`:
 
 ```bash
 $ mkdir -p ~/.config/systemd/user
 $ cp -v recsys.service ~/.config/systemd/user/
 ```
 
-**Step 17**: Importar variable de entoeno requeridas por la aplicación:
+**Step 17**: Import required env variables.
 
 ```bash
 $ echo "source ~/rec-sys/.shell.recsysrc" >> ~/.bashrc
 ```
 
-**Step 18**: Referscar la configuración de systemd.
+**Step 18**: Refresh systemd config.
 
 ```bash
 $ systemctl --user daemon-reload
 ```
 
-**Step 19**: Habilitar el servicio apra que se inie al bootear el sistema.
+**Step 19**: Start systemd service on boot.
 
 ```bash
 $ systemctl --user enable recsys
@@ -156,7 +156,7 @@ DATABASES = {
 }
 ```
 
-**Step 21**: Config isntalled miniconda path adn server port.
+**Step 21**: Config installed miniconda path.
 
 ```bash
 $ vim service.conf
@@ -172,7 +172,7 @@ export CONDA_PATH="$HOME/miniconda3"
 $ sudo apt install screen
 ```
 
-**Step 23**: open screen.
+**Step 23**: Open an screen session.
 
 ```bash
 $ screen
