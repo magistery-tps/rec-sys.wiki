@@ -14,7 +14,7 @@
 
 * [Diagramas de despliegue](https://github.com/magistery-tps/rec-sys/wiki/Diagramas-de-despliegue)
 
-* [Diagrama de clases](https://github.com/magistery-tps/rec-sys/wiki/Diagramas-de-despliegue)
+* [Diagrama de clases](https://github.com/magistery-tps/rec-sys/wiki/Diagrama-de-clases)
 
 * [SurpriseSimilarityMatrixJob](https://github.com/magistery-tps/rec-sys/wiki/SurpriseSimilarityMatrixJob)
 
