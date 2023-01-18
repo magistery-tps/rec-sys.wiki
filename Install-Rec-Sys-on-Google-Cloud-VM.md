@@ -10,47 +10,47 @@
 
 **Step 5**: Enable swap memory.
 
-    ```bash
-    $ sudo fallocate -l 1G /swapfile
-    $ sudo chmod 600 /swapfile
-    $ sudo mkswap /swapfile
-    $ sudo swapon /swapfile
-    $ sudo cp /etc/fstab /etc/fstab.bak
-    $ echo '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab
-    ```
+```bash
+$ sudo fallocate -l 1G /swapfile
+$ sudo chmod 600 /swapfile
+$ sudo mkswap /swapfile
+$ sudo swapon /swapfile
+$ sudo cp /etc/fstab /etc/fstab.bak
+$ echo '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab
+```
 
 **Step 6**: Install mariadb.
 
-    ```bash
-    $ sudo apt update
-    $ sudo apt-get install software-properties-common
-    $ sudo apt-key adv --recv-keys --keyserver hkp://keyserver.ubuntu.com:80 0xF1656F24C74CD1D8
-    $ sudo add-apt-repository 'deb [arch=amd64] http://mirror.zol.co.zw/mariadb/repo/10.3/ubuntu bionic main'
-    $ sudo apt update
-    $ sudo apt install mariadb-server
-    ```
+```bash
+$ sudo apt update
+$ sudo apt-get install software-properties-common
+$ sudo apt-key adv --recv-keys --keyserver hkp://keyserver.ubuntu.com:80 0xF1656F24C74CD1D8
+$ sudo add-apt-repository 'deb [arch=amd64] http://mirror.zol.co.zw/mariadb/repo/10.3/ubuntu bionic main'
+$ sudo apt update
+$ sudo apt install mariadb-server
+```
 
 **Step 7**: Install miniconda.
 
-    ```bash
-    $ curl https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh \
-       -o Miniconda3-latest-Linux-x86_64.sh
-    $ chmod +x Miniconda3-latest-Linux-x86_64.sh
-    $ bash Miniconda3-latest-Linux-x86_64.sh
-    $ source ~/.bashrc
-    ```
+```bash
+$ curl https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh \
+   -o Miniconda3-latest-Linux-x86_64.sh
+$ chmod +x Miniconda3-latest-Linux-x86_64.sh
+$ bash Miniconda3-latest-Linux-x86_64.sh
+$ source ~/.bashrc
+```
 
 **Step 9**: Install default dev tools used to compile packages.
 
-    ```bash
-    $ sudo apt-get install build-essential gcc make perl dkms
-    ```
+```bash
+$ sudo apt-get install build-essential gcc make perl dkms
+```
 
 **Step 10**: Install mamba.
 
-    ```bash
-    $ conda install -c conda-forge mamba
-    ```
+```bash
+$ conda install -c conda-forge mamba
+```
 
 **Step 11**: Clone rec-sys repository.
 
