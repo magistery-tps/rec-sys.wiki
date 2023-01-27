@@ -3,12 +3,9 @@
 Solo para usuarios de Windows.
 
 <p align="center">
-    
-    <a href="https://youtu.be/O8YXuHNdIIk" target="_tab" >
-    <img src="http://img.youtube.com/vi/O8YXuHNdIIk/0.jpg" 
-        title="Setup de entorno" 
-        alt="Setup de entorno"/>
-    </a>
+<a href="https://youtu.be/O8YXuHNdIIk" target="_tab" >
+<img src="http://img.youtube.com/vi/O8YXuHNdIIk/0.jpg" title="Setup de entorno" alt="Setup de entorno"/>
+</a>
 </p>
 
 ## Steps
