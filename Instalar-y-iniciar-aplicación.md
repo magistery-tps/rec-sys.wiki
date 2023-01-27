@@ -1,3 +1,15 @@
+## Video
+
+Solo para usuarios de Windows.
+
+<p align="center">
+    <a href="http://www.youtube.com/watch?v=O8YXuHNdIIk" target="_tab"/>
+    <img src="http://img.youtube.com/vi/O8YXuHNdIIk/0.jpg" 
+        title="Setup de entorno (Solo Windows)" 
+        alt="Setup de entorno (Solo Windows)"/>
+    </a>
+</p>
+
 ## Steps
 
 **Step 1**: Clonar repo.
