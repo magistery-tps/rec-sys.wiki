@@ -1,4 +1,4 @@
-En Rec-Sys cada recomendador tiene asociada dos matrices de similitud user-user e item-item. Es posible crear distintos recomendados a partir de las estas matrices. 
+En Rec-Sys cada recomendador tiene asociada dos matrices de similitud user-user e item-item. Es posible crear distintos recomendados a partir de estas matrices. 
 
 Las matrices item-item pueden calcularse con distintos modelos de filtros colaborativos. Mediando SDV, NFM, GMF, Biased-GMF, DEEP-FM, etc... Estos métodos generan matrices de similitud que en base a las interacciones de los usuarios.  Cuando no tenemos suficientes interacciones de los usuarios puede utilizarse un enfoque basado en contenido. Es decir, calcula la similitud utilizando atributos de los items.
 
