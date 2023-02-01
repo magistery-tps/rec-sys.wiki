@@ -14,7 +14,7 @@ Completar
 
 ## Jobs
 
-Para calcular las matrices de similitud user-user, item-item se utilizan dintitas configuraciones de jobs que corren en una instancia de Airflow. Estos jobs calculas las matrices usando SVD o NFM (Filtros colavorativos) y distintos modelos Bert pre-entrenados. A continuación el diagrama de clases.
+Para calcular las matrices de similitud user-user, item-item se utilizan distintas configuraciones de jobs que corren en una instancia de Airflow. Estos jobs calculas las matrices usando SVD o NFM (Filtros colaborativos) y distintos modelos Bert pre-entrenados. A continuación el diagrama de clases.
 
 <img src="https://raw.githubusercontent.com/magistery-tps/rec-sys/main/diagrams/client-side-behaviour-models.svg">
 
