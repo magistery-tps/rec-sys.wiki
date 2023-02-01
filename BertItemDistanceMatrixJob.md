@@ -1,9 +1,8 @@
-En Rec-Sys cada recomendador tiene asociada dos matrices de somilitud user-user e item-item. Es posible crear distintos recomendados a partir de las estas matrices. 
+En Rec-Sys cada recomendador tiene asociada dos matrices de similitud user-user e item-item. Es posible crear distintos recomendados a partir de las estas matrices. 
 
-Las matrices item-item pueden calcularse con disti
-ntos modelos de filtros colaborativos. Mediando SDV, NFM, GMF, Biased-GMF, DEEP-FM, etc... Estos metodo genera matricez de similitud que en base a las interaciones de los usuarios.  Cuando no tenemos suficientes interacciones de los usuarios puede utilizarse un enfoque basado encontenido. Es decir, calcula la similutid utilizando atributos de los items.
+Las matrices item-item pueden calcularse con distintos modelos de filtros colaborativos. Mediando SDV, NFM, GMF, Biased-GMF, DEEP-FM, etc... Estos métodos generan matrices de similitud que en base a las interacciones de los usuarios.  Cuando no tenemos suficientes interacciones de los usuarios puede utilizarse un enfoque basado en contenido. Es decir, calcula la similitud utilizando atributos de los items.
 
-El job o proceso `BertItemDistanceMatrixJob` calcula insentence embedding a partir del tutolo y descripción de los items. utiliza un modelo bert preentrenado el cual es parametro del job. De esta forma exsiten 4 jobs distintos cada uno utiliza un modelo distintos. los modelso utilizados son los siguientes:
+El job o proceso `BertItemDistanceMatrixJob` calcula un sentence embedding a partir del título y descripción de los items. Utiliza un modelo bert pre-entrenado el cual es parámetro del job. De esta forma existen 4 jobs distintos cada uno utiliza un modelo distintos. los modelos utilizados son los siguientes:
 
 * multi-qa-mpnet-base-dot-v1
 * all-mpnet-base-v2
@@ -12,4 +11,4 @@ El job o proceso `BertItemDistanceMatrixJob` calcula insentence embedding a part
 
 Ver [Pretrained Models](https://www.sbert.net/docs/pretrained_models.html) para mas detalle.
 
-Finamente, estos jobs genera nuevas matrices de distnacia item-item que pueden utilizase para mejorar las recomendaciones de tipo: items similares.
+Finamente, estos jobs genera nuevas matrices de distancia item-item que pueden utilizase para mejorar las recomendaciones de tipo: items similares.
