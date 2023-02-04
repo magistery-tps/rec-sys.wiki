@@ -6,6 +6,7 @@
 $ cd ~
 $ git clone https://github.com/magistery-tps/rec-sys.git
 $ mv airflow-systemd airflow
+$ mc rec-sys recsys
 $ cd recsys
 ```
 
