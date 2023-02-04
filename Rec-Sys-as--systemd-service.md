@@ -5,9 +5,7 @@
 ```bash
 $ cd ~
 $ git clone https://github.com/magistery-tps/rec-sys.git
-$ mv airflow-systemd airflow
-$ mc rec-sys recsys
-$ cd recsys
+$ cd rec-sys
 ```
 
 **Step 2**: Crear conda environment requerido para correr recsys como un servicio.
