@@ -68,7 +68,7 @@ $ mamba env create -f environment.yml
 **Step 13**: Activar environment.
 
 ```bash
-$ conda activate rec-sys
+$ conda activate recsys
 ```
 
 **Step 14**: Asign a passworf to root database user.
