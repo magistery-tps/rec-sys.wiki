@@ -26,7 +26,7 @@ $ conda env create -f environment.yml
 **Step 3**: Activar environment.
 
 ```bash
-$ conda activate rec-sys
+$ conda activate recsys
 ```
 
 **Step 4**: Crear base de datos.
